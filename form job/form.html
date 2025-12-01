@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2> Job Application Form</h2>
+        <p>Thank you for your interest in working with us. Please check below for available job opportunities that meet your criteria and send your application by filling out the job application form.</p>
+       <form action="thankyou.html" method="post">
+<div class="row">
+    <label>Name</label>
+    <input type="text" placeholder="First" required="3">
+    <input type="text" placeholder="Last" required="2">
+</div>
+<div class="row">
+    <label>Email</label>
+    <input type="Email" placeholder="Jhon.doe@example.com">
+
+</div>
+<div class="row">
+    <label>what position are you applying for ?</label>
+    <select>
+        <option>- select - </option>
+        <option>Developer</option>
+        <option>Designer</option>
+        <option>Manager</option>
+        <option>Accountant</option>
+    </select>
+</div>
+
+<label> Available Date</label>
+<input type="text"placeholder="MM / DD / YYYY">
+
+<div class="row">
+    <label>what is your current employment status ?</label>
+    <div class="options">
+        <label><input type="radio" name="status">Employed</label>
+          <label><input type="radio" name="status">Un employed</label>
+            <label><input type="radio" name="status">Self employed</label>
+        <label><input type="radio" name="status">Student</label>
+        </div>
+
+</div>
+<div class="row">
+    <label>Please provide your resume link</label>
+    <input type="url" placeholder="https://www.example.com/">
+
+    <label>Please upload your resume </label>
+    <input type="file">
+</div>
+<div class="row">
+    <label>Do you have any refrences (optional)</label>
+   <input type="text" placeholder="First" required="3">
+    <input type="text" placeholder="Last" required="2">
+
+</div>
+<div class="row">
+    <label>Refrence Email</label>
+    <input type="Email" placeholder="Jhon.doe@example.com">
+
+</div>
+<button type="submit">Submit here</button>
+
+        
+        </form>
+
+    
+    
+</body>
+</html>
